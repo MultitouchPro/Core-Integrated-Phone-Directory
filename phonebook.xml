@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AddressBook>
+  <Contact>
+    <FirstName>Amy</FirstName>
+    <LastName>Velazquez</LastName>
+    <Phone type="Work">
+      <phonenumber>100</phonenumber>
+      <accountindex>1</accountindex>
+    </Phone>
+  </Contact>
+  <Contact>
+    <FirstName>Greg</FirstName>
+    <LastName>Budrow</LastName>
+    <Phone type="Work">
+      <phonenumber>101</phonenumber>
+      <accountindex>1</accountindex>
+    </Phone>
+  </Contact>
+  <Contact>
+    <FirstName>Todd</FirstName>
+    <LastName>Duda</LastName>
+    <Phone type="Work">
+      <phonenumber>103</phonenumber>
+      <accountindex>1</accountindex>
+    </Phone>
+  </Contact>
+  <Contact>
+    <FirstName>Laura</FirstName>
+    <LastName>Duda</LastName>
+    <Phone type="Work">
+      <phonenumber>104</phonenumber>
+      <accountindex>1</accountindex>
+    </Phone>
+  </Contact>
+  <Contact>
+    <FirstName>Jen</FirstName>
+    <LastName>Diamond</LastName>
+    <Phone type="Work">
+      <phonenumber>109</phonenumber>
+      <accountindex>1</accountindex>
+    </Phone>
+  </Contact>
+  <Contact>
+    <FirstName>Yolanda</FirstName>
+    <LastName>Rodriguez</LastName>
+    <Phone type="Work">
+      <phonenumber>111</phonenumber>
+      <accountindex>1</accountindex>
+    </Phone>
+  </Contact>
+  <Contact>
+    <FirstName>Dave</FirstName>
+    <LastName>Diamond</LastName>
+    <Phone type="Work">
+      <phonenumber>202</phonenumber>
+      <accountindex>1</accountindex>
+    </Phone>
+  </Contact>
+  <Contact>
+    <FirstName>Production</FirstName>
+    <LastName>Room</LastName>
+    <Phone type="Work">
+      <phonenumber>203</phonenumber>
+      <accountindex>1</accountindex>
+    </Phone>
+  </Contact>
+</AddressBook>
